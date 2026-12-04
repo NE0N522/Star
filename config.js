@@ -1,6 +1,8 @@
 window.SHOP_CONFIG = {
   adminUsername: "op_star",
   sberRequisites: "",
-  recipientName: ""
+  recipientName: "",
+  // Дизайн: "native", "night" или "bright"
+  design: "night"
 };
 
